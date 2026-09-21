@@ -17,7 +17,7 @@ A movie browsing web app showcasing a collection of films, including a favorites
 - TMDB API
 
 ## Live Demo
-[View Live Website] (justiceelam.github.io/movie-library/)
+[View Live Website](https://justiceelam.github.io/movie-library/)
 
 ## Author
 Justice Elam
